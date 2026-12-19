@@ -31,3 +31,6 @@ Thumbs.db
 data/
 *.pdf
 .claude/
+
+!samples/
+!samples/*.pdf

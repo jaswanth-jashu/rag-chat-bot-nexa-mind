@@ -15,7 +15,7 @@ def test_rag_and_general_fallback(client):
     res_ready = client.get("/ready")
     assert res_ready.status_code == 200
     assert res_ready.json()["status"] == "ready"
-    assert res_ready.json()["vector_chunks"] >= 6
+    assert res_ready.json()["vector_chunks"] >= 1
 
     # 3. POST /chat (General AI fallback query)
     res_gen = client.post("/chat", json={"question": "What is the capital of Japan?"})

@@ -9,6 +9,7 @@ from app.core.security import hash_password
 from app.models.user import User, UserRole, UserStatus
 from app.models.document import Document
 from app.services.vectorstore import get_or_create_collection
+from app.services.ingestion import ingest_document
 
 logger = logging.getLogger("nexamind.seed")
 settings = get_settings()
@@ -88,6 +89,24 @@ def seed_demo_user_and_legacy_data(db: Session) -> User:
     user_doc_dir.mkdir(parents=True, exist_ok=True)
     target_resume = user_doc_dir / "legacy_resume_resume.pdf"
 
+    # 2b. Fresh install (no resume anywhere): ingest the bundled fictional sample resume
+    #     so the demo account has a baseline document to chat with.
+    sample_chunks = None
+    sample_resume = Path("samples") / "resume.pdf"
+    if sample_resume.exists() and not legacy_resume.exists() and not target_resume.exists():
+        try:
+            doc_dir.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(sample_resume, legacy_resume)
+            stats = ingest_document(
+                file_path=str(legacy_resume),
+                user_id=seed_user.id,
+                document_id="legacy_resume",
+            )
+            sample_chunks = stats["num_chunks"]
+            logger.info(f"Ingested sample resume ({sample_chunks} chunks) for seed user.")
+        except Exception as e:
+            logger.warning(f"Sample resume ingestion skipped: {e}")
+
     if legacy_resume.exists() and not target_resume.exists():
         shutil.copy2(legacy_resume, target_resume)
 
@@ -104,7 +123,7 @@ def seed_demo_user_and_legacy_data(db: Session) -> User:
             filename="resume.pdf",
             file_type="pdf",
             size_bytes=size,
-            chunk_count=6,
+            chunk_count=sample_chunks or 6,
             storage_path=str(target_resume if target_resume.exists() else legacy_resume),
             is_legacy=True
         )

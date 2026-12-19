@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2304 >>
+stream
+BT /F2 22 Tf 50 800 Td (Arjun Varma) Tj ET
+BT /F1 9 Tf 50 770 Td (Full-Stack & AI Engineer  |  arjun.varma@example.com  |  +91 90000 00000  |  Hyderabad, India) Tj ET
+BT /F2 12 Tf 50 740 Td (SUMMARY) Tj ET
+BT /F1 10 Tf 50 722 Td (Software engineer with 4 years of experience building web applications and AI-powered) Tj ET
+BT /F1 10 Tf 50 708 Td (products. Strong in Python, FastAPI, React and retrieval-augmented generation \(RAG\).) Tj ET
+BT /F2 12 Tf 50 688 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 50 670 Td (Languages: Python, JavaScript, TypeScript, SQL) Tj ET
+BT /F1 10 Tf 50 656 Td (Backend: FastAPI, Flask, SQLAlchemy, Alembic, REST APIs, JWT authentication) Tj ET
+BT /F1 10 Tf 50 642 Td (Frontend: React, Vite, HTML, CSS, Progressive Web Apps) Tj ET
+BT /F1 10 Tf 50 628 Td (AI/ML: RAG pipelines, ChromaDB, embeddings, prompt engineering, Groq and LLM APIs) Tj ET
+BT /F1 10 Tf 50 614 Td (Data & DevOps: PostgreSQL, SQLite, Docker, Git, GitHub Actions, Render) Tj ET
+BT /F2 12 Tf 50 594 Td (EXPERIENCE) Tj ET
+BT /F2 10.5 Tf 50 576 Td (AI Software Engineer - Nexa Labs \(Jan 2023 - Present\)) Tj ET
+BT /F1 10 Tf 50 561 Td (- Built NexaMind, a multi-user document Q&A assistant using RAG with per-user data isolation.) Tj ET
+BT /F1 10 Tf 50 547 Td (- Cut average answer latency by 40% by tuning chunking and retrieval thresholds.) Tj ET
+BT /F1 10 Tf 50 533 Td (- Shipped secure auth \(email verification, phone OTP, rotating refresh tokens\).) Tj ET
+BT /F2 10.5 Tf 50 519 Td (Software Developer - BrightApps \(Jun 2021 - Dec 2022\)) Tj ET
+BT /F1 10 Tf 50 504 Td (- Developed React dashboards and FastAPI services used by 10,000+ customers.) Tj ET
+BT /F1 10 Tf 50 490 Td (- Containerised services with Docker and automated deployments.) Tj ET
+BT /F2 12 Tf 50 470 Td (PROJECTS) Tj ET
+BT /F1 10 Tf 50 452 Td (- NexaMind: installable PWA chat app over your own PDF, DOCX, TXT and Markdown files.) Tj ET
+BT /F1 10 Tf 50 438 Td (- Smart Notes: semantic note search with embeddings and a Streamlit front end.) Tj ET
+BT /F2 12 Tf 50 418 Td (EDUCATION) Tj ET
+BT /F1 10 Tf 50 400 Td (B.Tech in Computer Science - Example Institute of Technology \(2017 - 2021\)) Tj ET
+BT /F2 12 Tf 50 380 Td (CERTIFICATIONS) Tj ET
+BT /F1 10 Tf 50 362 Td (- Machine Learning Specialization   - PostgreSQL for Developers) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002607 00000 n 
+0000002677 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2752
+%%EOF
